@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="600"><stop offset="0" stop-color="#2f8cff"/><stop offset="1" stop-color="#1fe0c8"/></linearGradient></defs>
+<g fill="none" stroke="#18c8f5" stroke-opacity=".38" stroke-width="2.5" stroke-linejoin="round"><path d="M184 120H300V100H358M420 162V250H500V268M120 184V338M342 290H438M280 352V438M172 400H250V500H268M392 500H440V540H458"/></g>
+<g fill="#1fe0c8" fill-opacity=".7"><circle cx="300" cy="120" r="4.5"/><circle cx="420" cy="250" r="4.5"/><circle cx="120" cy="260" r="4.5"/><circle cx="342" cy="290" r="4.5"/><circle cx="280" cy="438" r="4.5"/><circle cx="250" cy="450" r="4.5"/><circle cx="440" cy="500" r="4.5"/></g>
+<g fill="#18c8f5" fill-opacity=".06" stroke="#18c8f5" stroke-opacity=".28" stroke-width="2"><circle cx="120" cy="120" r="64"/><circle cx="420" cy="100" r="62"/><circle cx="280" cy="290" r="62"/><circle cx="500" cy="330" r="62"/><circle cx="110" cy="400" r="62"/><circle cx="330" cy="500" r="62"/><circle cx="520" cy="540" r="56"/></g>
+<g fill="none" stroke="url(#g)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".95">
+<g transform="translate(120 120)"><path d="M-32 22 0 -6 32 22M-24 16V42H24V16M-7 42V26H7V42M-10 -18A10 10 0 0 1 10 -18M-20 -18A20 20 0 0 1 20 -18M-30 -18A30 30 0 0 1 30 -18"/><circle cx="0" cy="-18" r="2.5" fill="#1fe0c8"/></g>
+<g transform="translate(420 100) scale(.85)"><path d="M-14 14A24 24 0 1 1 14 14V26H-14ZM-10 34H10M-7 42H7M-8 0 0 10 8 0M0 -44V-52M-34 -28-40 -34M34 -28 40 -34"/></g>
+<g transform="translate(280 290)"><path d="M0 -40 30 -28V6C30 26 14 38 0 44-14 38-30 26-30 6V-28ZM-12 2-3 11 14 -10"/></g>
+<g transform="translate(500 330) scale(.9)"><rect x="-40" y="-18" width="54" height="36" rx="8"/><circle cx="30" cy="0" r="14"/><circle cx="30" cy="0" r="5"/><path d="M-40 0H-50M-14 18V36H-32"/></g>
+<g transform="translate(110 400) scale(.9)"><path d="M0 -38V38M-33 -19 33 19M-33 19 33 -19M-8 -30 0 -24 8 -30M-8 30 0 24 8 30"/></g>
+<g transform="translate(330 500) scale(.9)"><path d="M10 -42-22 6H0L-10 42 24 -8H2Z"/></g>
+<g transform="translate(520 540) scale(.8)"><path d="M0 -42C-24 -10-26 8-26 14A26 26 0 0 0 26 14C26 8 24 -10 0 -42Z"/></g></g></svg>
